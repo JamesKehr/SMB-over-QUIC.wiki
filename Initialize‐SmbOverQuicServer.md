@@ -46,7 +46,7 @@ All parameter set options, except LogPath and Verbose, are required. The certifi
 The certificate thumbprint to be used to setup the SMB over QUIC server. The certificate must be in LocalMachine\My (Comptuer > Personal).
 
 ```yaml
-Type                       : System.String
+Type                       : String
 Parameter Sets             : Thumbprint
 Aliases                    :
 Required                   : True
