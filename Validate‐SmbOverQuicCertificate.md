@@ -1,5 +1,106 @@
 Runs basic checks against a certificate, or the entire LocalMachine\My store, to verify whether a certificate is SMB over QUIC (TLS 1.3) compatible.
 
+## SYNTAX
+
+```powershell
+.\Validate-SmbOverQuicCertificate.ps1 [-Thumbprint <String>] [-Detailed] [-IgnoreOS] [-Passthru] [-LogPath <String>] [-Verbose]
+```
+
+## Parameters
+
+### 
+
+### -Thumbprint
+
+The certificate thumbprint to be used to setup the SMB over QUIC server. The certificate must be in LocalMachine\My (Comptuer > Personal).
+
+```yaml
+Type                       : System.String
+Parameter Sets             : 
+Aliases                    :
+Required                   : True
+Position                   : Named
+Default value              : None
+Accept pipeline input      : False
+Accept wildcard characters : False
+```
+
+### -Detailed
+
+Generates a detailed output rather than default PowerShell formatting.
+
+```yaml
+Type                       : Switch
+Parameter Sets             :
+Aliases                    :
+Required                   : False
+Position                   : Named
+Default value              : None
+Accept pipeline input      : False
+Accept wildcard characters : False
+```
+
+### -IgnoreOS
+
+Can be used to test a certificate on an OS that cannot be used as an SMB over QUIC server.
+
+```yaml
+Type                       : Switch
+Parameter Sets             :
+Aliases                    :
+Required                   : False
+Position                   : Named
+Default value              : None
+Accept pipeline input      : False
+Accept wildcard characters : False
+```
+
+### -Passthru
+
+Passes the validation object(s) to the pipeline or success stream.
+
+```yaml
+Type                       : Switch
+Parameter Sets             :
+Aliases                    :
+Required                   : False
+Position                   : Named
+Default value              : None
+Accept pipeline input      : False
+Accept wildcard characters : False
+```
+
+### -LogPath
+
+Writes verbose logging to files in the provided path. This can be used to audit changes and the script actions and should be collected when submitting a GitHub issue for troubleshooting purposes.
+
+```yaml
+Type: String
+Parameter Sets:
+Aliases:
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -Verbose
+
+Writes verbose logging to the console.
+
+```yaml
+Type: Switch
+Parameter Sets: Self-signed certificate
+Aliases:
+Required: True
+Position: Named
+Default value: None
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+## Examples
 
 ```powershell
 ### Standard output mode ###
