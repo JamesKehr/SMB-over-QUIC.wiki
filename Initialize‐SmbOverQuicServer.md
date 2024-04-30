@@ -33,7 +33,7 @@ The certificate must be in the Computer > Personal store (Cert:\LocalMachine\My)
 
 ### Self-signed certificate set
 
-All parameters are required. The certificate will be installed to Computer > Personal (LocalMachine\My) with the public certificate installed to Computer > Trusted Root Certification Authorities (LocalMachine\Root)
+All parameter set options, except LogPath and Verbose, are required. The certificate will be installed to Computer > Personal (LocalMachine\My) with the public certificate installed to Computer > Trusted Root Certification Authorities (LocalMachine\Root)
 
 ```powershell
 .\Initialize-SmbOverQuicServer.ps1 -SelfSignedCert -Subject <String> -FriendlyName <String> -DnsNames <String[]> [-LogPath <String>] [-Verbose]
@@ -46,14 +46,14 @@ All parameters are required. The certificate will be installed to Computer > Per
 The certificate thumbprint to be used to setup the SMB over QUIC server. The certificate must be in LocalMachine\My (Comptuer > Personal).
 
 ```yaml
-Type: System.String
-Parameter Sets: Thumbprint
-Aliases:
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
+Type                       : System.String
+Parameter Sets             : Thumbprint
+Aliases                    :
+Required                   : True
+Position                   : Named
+Default value              : None
+Accept pipeline input      : False
+Accept wildcard characters : False
 ```
 
 ### -Certificate
@@ -61,14 +61,14 @@ Accept wildcard characters: False
 The certificate object to be used to setup the SMB over QUIC server. The certificate must be in LocalMachine\My (Comptuer > Personal).
 
 ```yaml
-Type: System.Security.Cryptography.X509Certificates.X509Certificate2
-Parameter Sets: Certificate
-Aliases:
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: True
-Accept wildcard characters: False
+Type                       : System.Security.Cryptography.X509Certificates.X509Certificate2
+Parameter Sets             : Certificate
+Aliases                    :
+Required                   : True
+Position                   : Named
+Default value              : None
+Accept pipeline input      : True
+Accept wildcard characters : False
 ```
 
 
@@ -78,13 +78,13 @@ Creates a TLS 1.3 capable certificate and uses it to setup the SMB over QUIC ser
 
 ```yaml
 Type: Switch
-Parameter Sets: Self-signed certificate
-Aliases:
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
+Parameter Sets             : Self-signed certificate
+Aliases                    :
+Required                   : True
+Position                   : Named
+Default value              : None
+Accept pipeline input      : False
+Accept wildcard characters : False
 ```
 
 
@@ -94,13 +94,13 @@ The certificate subject. This is required by SMB over QUIC, though what is conta
 
 ```yaml
 Type: String
-Parameter Sets: Self-signed certificate
-Aliases:
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
+Parameter Sets             : Self-signed certificate
+Aliases                    :
+Required                   : True
+Position                   : Named
+Default value              : None
+Accept pipeline input      : False
+Accept wildcard characters : False
 ```
 
 
@@ -109,14 +109,14 @@ Accept wildcard characters: False
 The certificate friendly name. This is required by SMB over QUIC, though what is contained in the subject does not matter. It just needs something.
 
 ```yaml
-Type: String
-Parameter Sets: Self-signed certificate
-Aliases:
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
+Type                       : String
+Parameter Sets             : Self-signed certificate
+Aliases                    :
+Required                   : True
+Position                   : Named
+Default value              : None
+Accept pipeline input      : False
+Accept wildcard characters : False
 ```
 
 ### -DnsNames
@@ -126,14 +126,14 @@ A list of all possible DNS names (short and FQDN) and IP address that can be use
 The client certificate check will fail if it tries to connect to a server using a name that is not in SAN/DnsNames list.
 
 ```yaml
-Type: String[]
-Parameter Sets: Self-signed certificate
-Aliases:
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
+Type                       : String[]
+Parameter Sets             : Self-signed certificate
+Aliases                    :
+Required                   : True
+Position                   : Named
+Default value              : None
+Accept pipeline input      : False
+Accept wildcard characters : False
 ```
 
 ### -LogPath
@@ -141,14 +141,14 @@ Accept wildcard characters: False
 Writes verbose logging to files in the provided path. This can be used to audit changes and the script actions, and should be collected when submitting a GitHub issue for troubleshooting purposes.
 
 ```yaml
-Type: String
-Parameter Sets: Self-signed certificate
-Aliases:
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
+Type                       : String
+Parameter Sets             : (All)
+Aliases                    :
+Required                   : False
+Position                   : Named
+Default value              : None
+Accept pipeline input      : False
+Accept wildcard characters : False
 ```
 
 ### -Verbose
@@ -156,14 +156,14 @@ Accept wildcard characters: False
 Writes verbose logging to the console.
 
 ```yaml
-Type: Switch
-Parameter Sets: Self-signed certificate
-Aliases:
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
+Type                       : Switch
+Parameter Sets             : (All)
+Aliases                    :
+Required                   : False
+Position                   : Named
+Default value              : None
+Accept pipeline input      : False
+Accept wildcard characters : False
 ```
 
 ## Examples
