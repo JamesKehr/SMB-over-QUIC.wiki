@@ -3,7 +3,12 @@ Runs basic checks against a certificate, or the entire LocalMachine\My store, to
 ## SYNTAX
 
 ```powershell
-.\Validate-SmbOverQuicCertificate.ps1 [-Thumbprint <String>] [-Detailed] [-IgnoreOS] [-Passthru] [-LogPath <String>] [-Verbose]
+.\Validate-SmbOverQuicCertificate.ps1 [-Thumbprint <String>] 
+                                      [-Detailed] 
+                                      [-IgnoreOS] 
+                                      [-Passthru] 
+                                      [-LogPath <String>] 
+                                      [-Verbose]
 ```
 
 ## Parameters
