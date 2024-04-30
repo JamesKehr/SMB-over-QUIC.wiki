@@ -75,14 +75,14 @@ Accept wildcard characters : False
 Writes verbose logging to files in the provided path. This can be used to audit changes and the script actions and should be collected when submitting a GitHub issue for troubleshooting purposes.
 
 ```yaml
-Type: String
-Parameter Sets:
-Aliases:
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
+Type                       : System.String
+Parameter Sets             :
+Aliases                    :
+Required                   : False
+Position                   : Named
+Default value              : None
+Accept pipeline input      : False
+Accept wildcard characters : False
 ```
 
 ### -Verbose
@@ -90,14 +90,14 @@ Accept wildcard characters: False
 Writes verbose logging to the console.
 
 ```yaml
-Type: Switch
-Parameter Sets: Self-signed certificate
-Aliases:
-Required: True
-Position: Named
-Default value: None
-Accept pipeline input: False
-Accept wildcard characters: False
+Type                       : Switch
+Parameter Sets             : 
+Aliases                    :
+Required                   : False
+Position                   : Named
+Default value              : None
+Accept pipeline input      : False
+Accept wildcard characters : False
 ```
 
 ## Examples
